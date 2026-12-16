@@ -1,0 +1,5 @@
+{
+  "appId": "com.nengtaowang.weatherapp",
+  "appName": "Weather App",
+  "webDir": "dist"
+}
