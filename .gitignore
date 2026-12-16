@@ -28,3 +28,6 @@ android/local.properties
 android/build/
 android/.gradle/
 android/app/build/
+
+# Local agent workspace data
+.workbuddy/
